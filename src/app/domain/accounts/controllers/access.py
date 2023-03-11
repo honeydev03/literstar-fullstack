@@ -14,7 +14,7 @@ from .. import guards, schemas
 from ..models import User
 from ..services import UserService
 
-logger = log.getLogger()
+logger = log.get_logger()
 
 
 def provides_user_service(db_session: AsyncSession) -> UserService:
