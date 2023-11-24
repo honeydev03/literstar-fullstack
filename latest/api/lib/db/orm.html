@@ -815,6 +815,51 @@ document.write(`
   <section id="orm">
 <h1>orm<a class="headerlink" href="#orm" title="Link to this heading">#</a></h1>
 <p>Application database ORM configuration</p>
+<p id="module-app.lib.db.orm">Application ORM configuration.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="app.lib.db.orm.DatabaseModel">
+<span class="sig-prename descclassname"><span class="pre">app.lib.db.orm.</span></span><span class="sig-name descname"><span class="pre">DatabaseModel</span></span><a class="headerlink" href="#app.lib.db.orm.DatabaseModel" title="Link to this definition">#</a></dt>
+<dd><p>alias of <a class="reference external" href="https://docs.litestar.dev/latest/reference/contrib/sqlalchemy/base.html#litestar.contrib.sqlalchemy.base.UUIDBase" title="(in Litestar)"><code class="xref py py-class docutils literal notranslate"><span class="pre">UUIDBase</span></code></a></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="app.lib.db.orm.TimestampedDatabaseModel">
+<span class="sig-prename descclassname"><span class="pre">app.lib.db.orm.</span></span><span class="sig-name descname"><span class="pre">TimestampedDatabaseModel</span></span><a class="headerlink" href="#app.lib.db.orm.TimestampedDatabaseModel" title="Link to this definition">#</a></dt>
+<dd><p>alias of <a class="reference external" href="https://docs.litestar.dev/latest/reference/contrib/sqlalchemy/base.html#litestar.contrib.sqlalchemy.base.UUIDAuditBase" title="(in Litestar)"><code class="xref py py-class docutils literal notranslate"><span class="pre">UUIDAuditBase</span></code></a></p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="app.lib.db.orm.model_from_dict">
+<span class="sig-prename descclassname"><span class="pre">app.lib.db.orm.</span></span><span class="sig-name descname"><span class="pre">model_from_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">ModelT</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.12)"><span class="pre">Any</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">ModelT</span></span></span><a class="reference internal" href="../../../_modules/app/lib/db/orm.html#model_from_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#app.lib.db.orm.model_from_dict" title="Link to this definition">#</a></dt>
+<dd><p>Return ORM Object from Dictionary.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="app.lib.db.orm.AuditColumns">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">app.lib.db.orm.</span></span><span class="sig-name descname"><span class="pre">AuditColumns</span></span><a class="reference internal" href="../../../_modules/advanced_alchemy/base.html#AuditColumns"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#app.lib.db.orm.AuditColumns" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/functions.html#object" title="(in Python v3.12)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Created/Updated At Fields Mixin.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="app.lib.db.orm.AuditColumns.created_at">
+<span class="sig-name descname"><span class="pre">created_at</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Mapped</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/datetime.html#datetime.datetime" title="(in Python v3.12)"><span class="pre">datetime</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">&lt;sqlalchemy.orm.properties.MappedColumn</span> <span class="pre">object&gt;</span></em><a class="headerlink" href="#app.lib.db.orm.AuditColumns.created_at" title="Link to this definition">#</a></dt>
+<dd><p>Date/time of instance creation.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="app.lib.db.orm.AuditColumns.updated_at">
+<span class="sig-name descname"><span class="pre">updated_at</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Mapped</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/datetime.html#datetime.datetime" title="(in Python v3.12)"><span class="pre">datetime</span></a><span class="p"><span class="pre">]</span></span></em><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">&lt;sqlalchemy.orm.properties.MappedColumn</span> <span class="pre">object&gt;</span></em><a class="headerlink" href="#app.lib.db.orm.AuditColumns.updated_at" title="Link to this definition">#</a></dt>
+<dd><p>Date/time of instance last update.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="app.lib.db.orm.SlugKey">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">app.lib.db.orm.</span></span><span class="sig-name descname"><span class="pre">SlugKey</span></span><a class="reference internal" href="../../../_modules/app/lib/db/orm.html#SlugKey"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#app.lib.db.orm.SlugKey" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/functions.html#object" title="(in Python v3.12)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Slug unique Field Model Mixin.</p>
+</dd></dl>
+
 </section>
 
 
@@ -853,6 +898,24 @@ document.write(`
             
               
                 <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.DatabaseModel"><code class="docutils literal notranslate"><span class="pre">DatabaseModel</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.TimestampedDatabaseModel"><code class="docutils literal notranslate"><span class="pre">TimestampedDatabaseModel</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.model_from_dict"><code class="docutils literal notranslate"><span class="pre">model_from_dict()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.AuditColumns"><code class="docutils literal notranslate"><span class="pre">AuditColumns</span></code></a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.AuditColumns.created_at"><code class="docutils literal notranslate"><span class="pre">AuditColumns.created_at</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.AuditColumns.updated_at"><code class="docutils literal notranslate"><span class="pre">AuditColumns.updated_at</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#app.lib.db.orm.SlugKey"><code class="docutils literal notranslate"><span class="pre">SlugKey</span></code></a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
   <div class="tocsection sourcelink">
