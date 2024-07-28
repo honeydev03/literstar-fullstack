@@ -1,34 +1,22 @@
-import DeleteUserForm from "@/pages/profile/partials/delete-user-form"
-import UpdatePasswordForm from "@/pages/profile/partials/update-password-form"
-import UpdateProfileInformationForm from "@/pages/profile/partials/update-profile-information-form"
-import { AppLayout } from "@/layouts/app-layout"
-import { Container } from "@/components/container"
 import { Head } from "@inertiajs/react"
+import React from "react"
+import { AppLayout } from "@/layouts/app-layout"
 import { Header } from "@/components/header"
+import { Container } from "@/components/container"
 
-interface Props {
-  mustVerifyEmail: boolean
-  status?: string
-}
-
-const title = "Team Home"
-export default function Show({ mustVerifyEmail, status }: Props) {
+export default function TeamShow({ about }: { about: string }) {
   return (
     <>
-      <Head title={title} />
-      <Header title={title} />
+      <Head title="Teams" />
+      <Header title="Team Info" />
       <Container>
-        <div className="max-w-3xl space-y-6">
-          <UpdateProfileInformationForm
-            mustVerifyEmail={mustVerifyEmail}
-            status={status}
-          />
-          <UpdatePasswordForm />
-          <DeleteUserForm />
+        {/* Your about page content goes here. */}
+        <div className="text-lime-600 dark:text-lime-400">
+          "resources/pages/team/show.tsx"
         </div>
       </Container>
     </>
   )
 }
 
-Show.layout = (page: any) => <AppLayout children={page} />
+TeamShow.layout = (page: React.ReactNode) => <AppLayout children={page} />
